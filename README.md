@@ -4,7 +4,7 @@
 **Live website:** [ThermoWise on Streamlit](https://thermowise-energy-calculator.streamlit.app/)  
 **Code repository:** [ThermoWise on GitHub](https://github.com/chibuzorvictorobih-web/thermowise-energy-calculator)
 
-> **Release status:** This folder is the prepared **2.0 release package**. The live website will only show version 2.0 **after** this code is committed to the connected GitHub repository and Streamlit rebuilds the app. Do not assume the link already has the upgraded features.
+> **Release status:** **ThermoWise 2.0 is live** on Streamlit Community Cloud. The deployed application displays all five tabs, including **Decentralised System**. On 20 October 2026, the 24-hour example simulation was run successfully in the live browser interface, reporting 2,181 kWh_th of heat demand and a hybrid operating cost of 43.24 USD under the example assumptions. This is a functional smoke test, not independent validation of engineering accuracy.
 
 ## Overview
 
@@ -124,4 +124,4 @@ All example data is synthetic. No private laptop paths, employer-specific operat
 
 ## Project status
 
-**Prepared version 2.0 release candidate.** Numerical tests and syntax checks pass locally. Deployment requires updating the GitHub repository, after which Streamlit Community Cloud normally rebuilds the connected app. Only mark the release “Live” when post-deployment UI checks pass.
+**ThermoWise 2.0 is deployed and operational.** The live Streamlit interface and its decentralised 24-hour example simulation were manually smoke-tested on 20 October 2026. Automated engineering tests are included in the repository; the live smoke test does not replace comprehensive model validation.
