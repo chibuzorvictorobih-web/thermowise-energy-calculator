@@ -17,7 +17,7 @@ On a Windows laptop, extract the ZIP and double-click `RUN_THERMOWISE_WINDOWS.ba
 
 There are two approaches:
 
-**Simpler:** ask ChatGPT to publish the already verified release files directly to the connected GitHub repository once you approve. This requires an available and authorized GitHub connection; confirm the live update before it is performed.
+**Using an authorized GitHub integration:** publish the verified release files to the connected repository after reviewing and approving the changes. Confirm that the update appears on the correct branch.
 
 **Manual:** open the existing repository on GitHub. Use **Add file → Upload files** for new files, and open each existing file and use its edit/update option for replacements if GitHub's uploader does not offer replacement. Keep every file in this folder at the repository root except `.github/workflows/tests.yml`, which must remain at that nested path. Do not upload the outer ZIP, `.venv`, `.env`, temporary bytecode, or private files.
 
